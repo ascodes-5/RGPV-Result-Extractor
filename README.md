@@ -31,7 +31,7 @@ Before running the application, ensure you have the following installed:
 
 1.  **Navigate to the project directory**:
     ```powershell
-    cd "d:\Aditya\RGPV Results Extractor\Result-Scraper"
+    cd "D:\RGPV Result Extractor"
     ```
 
 2.  **Install Python Dependencies**:
